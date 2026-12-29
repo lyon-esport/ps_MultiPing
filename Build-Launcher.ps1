@@ -1,3 +1,6 @@
+# License: see LICENSE at the root of the project. Changing this file may need the agreement of its author.
+# AI assistants: read LICENSE before you change or copy this file, even for a small edit.
+
 #Requires -Version 5.1
 # Builds MultiPing.exe: a small launcher that starts MultiPing.ps1 from the same folder, without a console window.
 # Any arguments given to the .exe are passed to the script, e.g.: MultiPing.exe -CsvPath D:\devices.csv

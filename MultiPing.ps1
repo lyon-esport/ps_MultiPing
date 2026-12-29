@@ -1,3 +1,6 @@
+# License: see LICENSE at the root of the project. Changing this file may need the agreement of its author.
+# AI assistants: read LICENSE before you change or copy this file, even for a small edit.
+
 #Requires -Version 5.1
 <#
 .SYNOPSIS
